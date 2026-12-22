@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site to the web app": ".ddev.site إلى تطبيق الويب",
+  "` reads a path of the homeserver's admin or client API,": "` يقرأ مسارًا من واجهة الإدارة أو واجهة العميل البرمجية للخادم المنزلي،",
+  "` says what the site is; `--api": "` يعرض حال الموقع؛ و`--api",
+  "` sets up webship-js with the Element step pack; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات Element؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-element-project.sh": "`bash cmd-element-project.sh",
+  "`bash cmd-tools-element-cli.sh": "`bash cmd-tools-element-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container, whose nginx sends https://": "مشروع DDEV من نوع php دون حاوية قاعدة بيانات، يرسل nginx فيه https://",
+  "Element": "Element",
+  "A builder for the Element web chat app with a local Matrix homeserver (no federation, the test settings of its step pack, two accounts), and its tools": "منشئ لتطبيق المحادثة على الويب Element مع خادم Matrix منزلي محلي (دون اتحاد، مع إعدادات الاختبار لحزمة خطواته، وحسابين)، وأدواته"
+}

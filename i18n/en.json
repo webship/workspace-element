@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site to the web app",
+  "` reads a path of the homeserver's admin or client API,",
+  "` says what the site is; `--api",
+  "` sets up webship-js with the Element step pack; `--run` runs the suite.",
+  "`bash cmd-element-project.sh",
+  "`bash cmd-tools-element-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "a DDEV project of type php with no database container, whose nginx sends https://"
+]
